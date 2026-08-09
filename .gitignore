@@ -1,0 +1,15 @@
+# Ignore the compiled C++ executable binary
+cryptodetect
+
+# Ignore build artifacts and generated kernel headers
+src/*.o
+src/*.skel.h
+src/vmlinux.h
+
+# Ignore runtime logs
+security_alerts.json
+
+# Ignore Python virtual environment and caches
+venv/
+__pycache__/
+.env
